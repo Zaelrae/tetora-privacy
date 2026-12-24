@@ -151,7 +151,7 @@
         This policy explains what data Tetora processes, why it is needed, how long it is
         kept, how it is protected, and how to request access, correction, or deletion.
       </p>
-      <p class="updated">Effective and last updated: 15 July 2026</p>
+      <p class="updated">Effective and last updated: 24 December 2026</p>
     </header>
 
     <div class="summary" aria-label="Privacy summary">
@@ -188,7 +188,10 @@
         <li><strong>Discord identifiers and member details:</strong> server, user, channel, role, and message IDs; usernames or display names; role membership; join, leave, boost, and account timing information needed for configured server features.</li>
         <li><strong>Server configuration:</strong> feature settings, selected channels and roles, panel configuration, FAQs, scheduled announcements, and similar administrator-provided content.</li>
         <li><strong>Feature records:</strong> XP, levels, achievements, economy balances and transactions, giveaways and entries, ticket status and channel references, moderation cases, verification status, and audit details such as the responsible moderator and timestamp.</li>
-        <li><strong>Message content:</strong> content, links, embeds, and attachment indicators may be examined when needed for commands, XP, moderation and cross-channel anti-spam rules, bump reminders, summaries, or another enabled feature.</li>
+        <li><strong>Joins, invites and roles:</strong> when a server turns these on, which invite a member used and who created it, and the roles a member had when they left, so they can be given back if the member returns.</li>
+        <li><strong>Modmail:</strong> when a server turns it on, which member has a conversation with staff, its staff thread, and when it was opened and closed. The messages are passed between the member's direct messages and the staff thread and are not stored in Tetora's database.</li>
+        <li><strong>Dashboard sign-in:</strong> when someone signs in to the Tetora dashboard with Discord, their Discord ID and an access token that lets Tetora see which servers they manage. These are stored encrypted with a key that only the person's browser holds.</li>
+        <li><strong>Message content:</strong> content, links, embeds, and attachment indicators may be examined when needed for commands, XP, moderation and cross-channel anti-spam rules, bump reminders, summaries, the AI moderator, or another enabled feature.</li>
         <li><strong>Moderation evidence:</strong> when automation escalates an uncertain incident for human review, relevant message excerpts and their channel/message references may be stored with the case.</li>
       </ul>
       <p class="notice">
@@ -211,7 +214,7 @@
       <p>
         Tetora uses message content for configured moderation and anti-abuse protection,
         including cross-channel correlation, and for features that inherently depend on a
-        message, such as XP, bump detection, and deliberately invoked AI summaries. Most
+        message, such as XP, bump detection, modmail, AI summaries, and the optional AI moderator. Most
         content is handled only long enough to evaluate the event or complete the request.
         Excerpts are persisted only when an incident is escalated for human moderation
         review and are automatically redacted within 30 days.
@@ -223,9 +226,10 @@
       </p>
       <p class="notice">
         Moderation is a server-level safety function and cannot be individually disabled
-        while a person participates in a server where it is enabled. Optional features such
-        as AI commands run only when deliberately invoked, and server administrators can
-        disable or reconfigure Tetora features.
+        while a person participates in a server where it is enabled. AI commands run only
+        when someone uses them. The AI moderator is different: where server staff turn it
+        on, it reads new messages by itself. Server administrators can disable or
+        reconfigure Tetora features.
       </p>
     </section>
 
@@ -255,13 +259,30 @@
     <section id="ai">
       <h2>6. AI-assisted features</h2>
       <p>
-        When someone deliberately uses an AI command, the prompt and any context needed for
+        <strong>AI commands.</strong> When someone deliberately uses an AI command, the prompt and any context needed for
         that request may be sent to the operator-configured, self-hosted language-model
-        service. For example, a summary request needs the selected recent messages. Tetora
-        does not use message content to train AI or machine-learning models, and the bot does
-        not persist ordinary AI prompts or responses in its database. The model service is
-        hosted on operator-controlled infrastructure rather than being used for advertising
-        or data brokerage.
+        service. For example, a summary request needs the selected recent messages. Recent
+        questions and answers are kept in memory for up to 30 minutes, so a reply can
+        continue the conversation, and are not saved in the database.
+      </p>
+      <p>
+        <strong>AI moderator.</strong> This is off unless server staff turn it on. While it
+        is on, new messages in that server are sent in small batches to the same self-hosted
+        service, which looks for likely rule breaks. It never deletes a message or punishes
+        anyone: it shows a message to that server's staff, who decide what to do. Excerpts
+        of flagged messages follow the 30-day limit for moderation evidence. Messages that
+        are not flagged are not stored.
+      </p>
+      <p>
+        <strong>Looking things up.</strong> To answer a question about current information,
+        such as the weather, sports scores or an encyclopedia article, Tetora may send the
+        search words to a public information service. It does not send the person's Discord
+        name or ID.
+      </p>
+      <p>
+        Tetora does not use message content to train AI or machine-learning models. The
+        model service is hosted on operator-controlled infrastructure and is not used for
+        advertising or data brokerage.
       </p>
     </section>
 
@@ -277,6 +298,8 @@
             <tr><td>Moderation-review excerpts</td><td>Automatically redacted no later than 30 days after the case is created. Non-content case decisions and audit metadata may remain.</td></tr>
             <tr><td>Date of birth</td><td>Used in memory for the 18+ decision and not retained by Tetora.</td></tr>
             <tr><td>Server settings and feature records</td><td>Kept while needed to provide the feature, preserve balances or progress, maintain safety or audit history, or until an applicable deletion request is completed.</td></tr>
+            <tr><td>Roles remembered after leaving</td><td>30 days unless the server chooses another period, up to 365 days.</td></tr>
+            <tr><td>Dashboard sign-in</td><td>Until sign-out, or about a week after signing in.</td></tr>
             <tr><td>Messages Tetora posts in Discord</td><td>Kept within Discord until deleted by authorised server staff, a user with access, or Tetora's applicable feature controls.</td></tr>
           </tbody>
         </table>
@@ -295,7 +318,8 @@
       <p>
         Tetora does not sell personal data, build advertising profiles, or share data with
         data brokers. Data is handled through Discord and operator-controlled infrastructure,
-        including the self-hosted AI service when an AI feature is invoked. It may also be
+        including the self-hosted AI service when an AI feature is used, and the search words
+        of a lookup go to the public service that answers it. It may also be
         disclosed when reasonably necessary to comply with law, protect users, investigate
         abuse, or secure the service.
       </p>
