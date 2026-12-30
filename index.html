@@ -151,13 +151,13 @@
         This policy explains what data Tetora processes, why it is needed, how long it is
         kept, how it is protected, and how to request access, correction, or deletion.
       </p>
-      <p class="updated">Effective and last updated: 24 December 2026</p>
+      <p class="updated">Effective and last updated: 30 December 2026</p>
     </header>
 
     <div class="summary" aria-label="Privacy summary">
       <div><strong>No data sales</strong><span>Tetora does not sell data or use it for advertising.</span></div>
       <div><strong>No Presence tracking</strong><span>Tetora does not request or use Discord Presence data.</span></div>
-      <div><strong>30-day evidence limit</strong><span>Saved moderation excerpts are automatically redacted.</span></div>
+      <div><strong>30-day evidence limit</strong><span>Saved moderation excerpts are redacted after 30 days unless a server sets another period.</span></div>
     </div>
 
     <nav aria-label="Policy sections">
@@ -188,6 +188,8 @@
         <li><strong>Discord identifiers and member details:</strong> server, user, channel, role, and message IDs; usernames or display names; role membership; join, leave, boost, and account timing information needed for configured server features.</li>
         <li><strong>Server configuration:</strong> feature settings, selected channels and roles, panel configuration, FAQs, scheduled announcements, and similar administrator-provided content.</li>
         <li><strong>Feature records:</strong> XP, levels, achievements, economy balances and transactions, giveaways and entries, ticket status and channel references, moderation cases, verification status, and audit details such as the responsible moderator and timestamp.</li>
+        <li><strong>Things members submit:</strong> a birthday (day and month only), reminders, suggestions, and reports or appeals to staff. A report about a message includes an excerpt of that message.</li>
+        <li><strong>Ticket transcripts:</strong> when a server turns them on, the ticket's messages are saved to a file that Tetora posts in a private staff channel. Tetora's database holds the text only until the file is posted.</li>
         <li><strong>Joins, invites and roles:</strong> when a server turns these on, which invite a member used and who created it, and the roles a member had when they left, so they can be given back if the member returns.</li>
         <li><strong>Modmail:</strong> when a server turns it on, which member has a conversation with staff, its staff thread, and when it was opened and closed. The messages are passed between the member's direct messages and the staff thread and are not stored in Tetora's database.</li>
         <li><strong>Dashboard sign-in:</strong> when someone signs in to the Tetora dashboard with Discord, their Discord ID and an access token that lets Tetora see which servers they manage. These are stored encrypted with a key that only the person's browser holds.</li>
@@ -216,8 +218,9 @@
         including cross-channel correlation, and for features that inherently depend on a
         message, such as XP, bump detection, modmail, AI summaries, and the optional AI moderator. Most
         content is handled only long enough to evaluate the event or complete the request.
-        Excerpts are persisted only when an incident is escalated for human moderation
-        review and are automatically redacted within 30 days.
+        Excerpts are saved when an incident is escalated for human moderation review or a
+        member reports a message, and ticket messages are saved when a server uses ticket
+        transcripts. Section 7 says how long each is kept.
       </p>
       <h3>Presence</h3>
       <p>
@@ -262,15 +265,15 @@
         <strong>AI commands.</strong> When someone deliberately uses an AI command, the prompt and any context needed for
         that request may be sent to the operator-configured, self-hosted language-model
         service. For example, a summary request needs the selected recent messages. Recent
-        questions and answers are kept in memory for up to 30 minutes, so a reply can
-        continue the conversation, and are not saved in the database.
+        questions and answers are kept in memory until 30 minutes after the last reply, so a reply
+        can continue the conversation, and are not saved in the database.
       </p>
       <p>
         <strong>AI moderator.</strong> This is off unless server staff turn it on. While it
         is on, new messages in that server are sent in small batches to the same self-hosted
         service, which looks for likely rule breaks. It never deletes a message or punishes
         anyone: it shows a message to that server's staff, who decide what to do. Excerpts
-        of flagged messages follow the 30-day limit for moderation evidence. Messages that
+        of flagged messages are kept as long as other moderation-review excerpts (section 7). Messages that
         are not flagged are not stored.
       </p>
       <p>
@@ -295,8 +298,10 @@
           </thead>
           <tbody>
             <tr><td>Ordinary message content</td><td>Processed transiently for the event or requested feature and not added to Tetora's off-platform database.</td></tr>
-            <tr><td>Moderation-review excerpts</td><td>Automatically redacted no later than 30 days after the case is created. Non-content case decisions and audit metadata may remain.</td></tr>
-            <tr><td>Date of birth</td><td>Used in memory for the 18+ decision and not retained by Tetora.</td></tr>
+            <tr><td>Moderation-review excerpts</td><td>Automatically redacted after 30 days, unless the server chooses another period, from 1 to 365 days. Non-content case decisions and audit metadata may remain.</td></tr>
+            <tr><td>Member reports, including the reported message's excerpt</td><td>Kept until an applicable deletion request is completed.</td></tr>
+            <tr><td>Ticket transcripts</td><td>The posted file stays in the server's staff channel until staff delete it, or until the retention period the server sets.</td></tr>
+            <tr><td>Date of birth for age verification</td><td>Used in memory for the 18+ decision and not retained by Tetora.</td></tr>
             <tr><td>Server settings and feature records</td><td>Kept while needed to provide the feature, preserve balances or progress, maintain safety or audit history, or until an applicable deletion request is completed.</td></tr>
             <tr><td>Roles remembered after leaving</td><td>30 days unless the server chooses another period, up to 365 days.</td></tr>
             <tr><td>Dashboard sign-in</td><td>Until sign-out, or about a week after signing in.</td></tr>
