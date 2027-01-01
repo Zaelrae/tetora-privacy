@@ -193,6 +193,7 @@
         <li><strong>Ticket transcripts:</strong> when a server turns them on, the ticket's messages are saved to a file that Tetora posts in a private staff channel. Tetora's database holds the text only until the file is posted.</li>
         <li><strong>Joins, invites and roles:</strong> when a server turns these on, which invite a member used and who created it, and the roles a member had when they left, so they can be given back if the member returns.</li>
         <li><strong>Captcha check:</strong> when a server turns this on, which new members still have to pass it, when their check started, how many wrong codes they typed, and when they can try again. The code in the picture is held only in memory and is not saved.</li>
+        <li><strong>Booster roles:</strong> when a server lets boosters make their own role, the member's ID, the role's ID, and when their boost ended. The role's name, colour and icon are stored by Discord, not in Tetora's database.</li>
         <li><strong>Modmail:</strong> when a server turns it on, which member has a conversation with staff, its staff thread, and when it was opened and closed. The messages are passed between the member's direct messages and the staff thread and are not stored in Tetora's database.</li>
         <li><strong>Dashboard sign-in:</strong> when someone signs in to the Tetora dashboard with Discord, their Discord ID and an access token that lets Tetora see which servers they are in and which they manage. These are stored encrypted with a key that only the person's browser holds.</li>
         <li><strong>Message content:</strong> content, links, embeds, and attachment indicators may be examined when needed for commands, XP, moderation and cross-channel anti-spam rules, bump reminders, summaries, the AI moderator, or another enabled feature.</li>
@@ -315,6 +316,7 @@
             <tr><td>Server settings and feature records</td><td>Kept while needed to provide the feature, preserve balances or progress, maintain safety or audit history, or until an applicable deletion request is completed or the server's data is deleted.</td></tr>
             <tr><td>Roles remembered after leaving</td><td>30 days unless the server chooses another period, up to 365 days.</td></tr>
             <tr><td>Captcha check progress</td><td>Kept while the member is waiting, then removed within about two days of them passing or leaving.</td></tr>
+            <tr><td>Booster role records</td><td>Kept while the member is boosting and for 7 days after the boost ends, or until they delete the role.</td></tr>
             <tr><td>AI use counts</td><td>About a week.</td></tr>
             <tr><td>Dashboard sign-in</td><td>Until sign-out, or about a week after signing in.</td></tr>
             <tr><td>Premium purchases</td><td>Kept while the subscription runs and afterwards as a payment record, until a deletion request is completed. Some details may be kept longer where the law requires it.</td></tr>
