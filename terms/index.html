@@ -79,9 +79,10 @@
       text-transform: uppercase;
     }
 
-    h1, h2 { line-height: 1.2; }
+    h1, h2, h3 { line-height: 1.2; }
     h1 { margin: 0; font-size: clamp(2.2rem, 8vw, 4.2rem); letter-spacing: -0.045em; }
     h2 { margin: 0 0 0.8rem; font-size: 1.32rem; }
+    h3 { margin: 1.35rem 0 0.45rem; font-size: 1.05rem; }
     p, ul { color: var(--muted); }
     p:last-child, ul:last-child { margin-bottom: 0; }
     .lead { max-width: 64ch; margin: 1rem 0 0; font-size: 1.08rem; }
@@ -111,10 +112,11 @@
       <p class="eyebrow">Tetora Discord Bot</p>
       <h1>Terms of Service</h1>
       <p class="lead">
-        These terms set out the conditions for installing, configuring, and using Tetora.
-        By adding Tetora to a Discord server or using its features, you agree to these terms.
+        These terms set out the conditions for installing, configuring and using Tetora,
+        including Tetora Premium. By adding Tetora to a Discord server, using its features or
+        buying Premium, you agree to these terms.
       </p>
-      <p class="updated">Effective and last updated: 15 July 2026</p>
+      <p class="updated">Effective and last updated: 1 January 2027</p>
     </header>
 
     <nav aria-label="Terms sections">
@@ -124,6 +126,8 @@
         <li><a href="#admins">Administrators</a></li>
         <li><a href="#acceptable-use">Acceptable use</a></li>
         <li><a href="#moderation">Moderation</a></li>
+        <li><a href="#premium">Premium</a></li>
+        <li><a href="#refunds">Refunds</a></li>
         <li><a href="#availability">Availability</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -136,6 +140,10 @@
         moderation, member-management, ticket, giveaway, announcement, FAQ, economy, XP,
         and related server features. Features may differ between servers because server
         administrators choose which features to enable and how to configure them.
+      </p>
+      <p>
+        Tetora is free to use, with limits. Tetora Premium is an optional paid subscription,
+        described in <a href="#premium">section 6</a>.
       </p>
     </section>
 
@@ -175,6 +183,8 @@
         <li>harass, threaten, exploit, deceive, or unlawfully discriminate against anyone;</li>
         <li>distribute malware, phishing, scams, spam, or other harmful material;</li>
         <li>evade moderation, access controls, rate limits, or other safety measures;</li>
+        <li>get around the limits of the free plan or Premium;</li>
+        <li>resell Premium, or charge others for a server's access to it;</li>
         <li>gain unauthorised access to Tetora, its host, data, tokens, or another server;</li>
         <li>interfere with the service, probe it for vulnerabilities without prior permission, or impose an unreasonable load; or</li>
         <li>use Tetora's outputs or automation as the sole basis for a high-impact decision where human review is reasonably required.</li>
@@ -201,8 +211,69 @@
       </p>
     </section>
 
+    <section id="premium">
+      <h2>6. Tetora Premium</h2>
+      <h3>What it is</h3>
+      <p>
+        Premium raises Tetora's limits and opens more features for one Discord server. The Premium page on the <a href="https://dashboard.tetora.xyz/premium">Tetora dashboard</a> lists what the free plan and Premium include, with the limits of each. Premium also has limits, which keep Tetora working for everyone.
+      </p>
+      <h3>Price and renewal</h3>
+      <p>
+        Premium costs US$5 a month or US$38 a year, with tax included. Stripe may show the price in your local currency at checkout. Your subscription renews automatically for the same length of time until you cancel. You can switch between monthly and yearly from the Premium page.
+      </p>
+      <p>
+        If the price changes, you are told at least 30 days before the new price applies to you, and you can cancel first.
+      </p>
+      <p>
+        You must be old enough to make a binding contract where you live, or have permission from a parent or guardian who can.
+      </p>
+      <h3>Payment</h3>
+      <p>
+        Stripe handles payments through its Managed Payments service, and your purchase is shown as "Sold through Link". Link is Stripe's checkout service. Stripe takes the payment, handles sales tax, and sends receipts. Your statement shows LINK.COM* followed by Tetora's name. <a href="https://link.com/terms">Link's terms</a> also apply to the payment. Tetora's operator remains responsible for Premium itself and never sees your full card details.
+      </p>
+      <h3>One subscription, one server</h3>
+      <p>
+        Each subscription makes one server Premium. You choose the server on the Premium page, from the servers you share with Tetora. You do not need to be staff there. You can move the subscription to another server once 7 days have passed since you last chose one. The operator may allow an earlier move.
+      </p>
+      <p>
+        Premium belongs to the buyer, not to the server. Buying it does not give you any control over a server or its settings. If you want Premium on more than one server, you need a subscription for each.
+      </p>
+      <h3>Cancelling</h3>
+      <p>
+        You can cancel at any time from the Premium page or your <a href="https://link.com">Link account</a>. Premium stays on until the end of the time you have paid for, and you are not charged again.
+      </p>
+      <p>
+        Removing Tetora from a server, leaving the server, or deleting it does not cancel your subscription. Cancel it, or move it to another server.
+      </p>
+      <h3 id="refunds">Refunds</h3>
+      <p>
+        If you ask within 14 days of your first payment, you get a full refund. After that, payments are not refunded in part when you cancel early. Stripe may also approve a refund itself within 60 days of a payment.
+      </p>
+      <p>
+        To ask for a refund, email <a href="mailto:zaelrae@pm.me?subject=Tetora%20Premium%20refund">zaelrae@pm.me</a> or use your Link account. A full refund of your current payment ends Premium straight away.
+      </p>
+      <p>
+        Nothing in this section limits your rights under consumer law, including the Australian Consumer Law and any cooling-off period where you live.
+      </p>
+      <h3>Failed and disputed payments</h3>
+      <p>
+        If a renewal payment fails, Premium stays on while Stripe tries again, for up to two weeks. If it still fails, the subscription ends.
+      </p>
+      <p>
+        If you dispute a payment with your bank or card provider, the subscription ends straight away. Please email first, because most problems can be fixed faster that way.
+      </p>
+      <h3>When Premium ends</h3>
+      <p>
+        The server goes back to the free plan. Premium settings are saved but switched off. Items over the free limits are paused, oldest first, and staff can choose which ones stay on. Nothing is deleted because Premium ended, and everything comes back if the server has Premium again.
+      </p>
+      <h3>Premium given for free</h3>
+      <p>
+        The operator may give a server Premium for free, for a set time or with no end date. Free Premium has no payment, renewal or refund. It stays with that server, cannot be moved or sold, and can be ended by the operator at any time.
+      </p>
+    </section>
+
     <section id="privacy">
-      <h2>6. Privacy</h2>
+      <h2>7. Privacy</h2>
       <p>
         Tetora's collection, use, retention, security, and deletion of data are described in
         the <a href="../">Tetora Privacy Policy</a>. By using Tetora, you acknowledge that
@@ -212,7 +283,7 @@
     </section>
 
     <section id="availability">
-      <h2>7. Availability and changes</h2>
+      <h2>8. Availability and changes</h2>
       <p>
         Tetora is provided on an as-available basis. Maintenance, outages, Discord API
         changes, security incidents, or other circumstances may interrupt or change the
@@ -220,20 +291,28 @@
         guaranteed. Features or these terms may be changed as the bot develops; material
         changes will be posted on this page with a revised effective date.
       </p>
+      <p>
+        If Tetora shuts down, Premium subscribers get at least 30 days' notice. No subscription
+        renews after that notice, and the unused part of a yearly subscription is refunded.
+      </p>
     </section>
 
     <section id="suspension">
-      <h2>8. Suspension and termination</h2>
+      <h2>9. Suspension and termination</h2>
       <p>
         Access to Tetora may be limited or terminated when reasonably necessary to protect
         users or the service, respond to abuse or legal requirements, enforce these terms,
         or discontinue the service. Server administrators may remove Tetora at any time and
         may request deletion as described in the Privacy Policy.
       </p>
+      <p>
+        If Premium is used to seriously or repeatedly break these terms or Discord's rules, the
+        operator may end it without a refund, except where the law requires one.
+      </p>
     </section>
 
     <section id="disclaimers">
-      <h2>9. Disclaimers and liability</h2>
+      <h2>10. Disclaimers and liability</h2>
       <p>
         To the extent permitted by law, Tetora is provided without warranties of
         uninterrupted operation, accuracy, fitness for a particular purpose, or
@@ -243,16 +322,25 @@
         outages, or third-party conduct.
       </p>
       <p>
-        Nothing in these terms excludes a right, warranty, or liability that cannot legally
-        be excluded or limited. If any provision is unenforceable, the remaining provisions
+        Nothing in these terms excludes a right, warranty, guarantee, or liability that cannot
+        legally be excluded or limited, including consumer guarantees under the Australian
+        Consumer Law. If any provision is unenforceable, the remaining provisions
         continue to apply.
       </p>
     </section>
 
-    <section id="contact">
-      <h2>10. Contact</h2>
+    <section id="youtube">
+      <h2>11. YouTube</h2>
       <p>
-        Questions about these terms can be sent to
+        Creator alerts and some answers use YouTube API Services. By using them, you agree to
+        the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>12. Contact</h2>
+      <p>
+        Questions about these terms or Premium can be sent to
         <a href="mailto:zaelrae@pm.me?subject=Tetora%20Terms%20of%20Service">zaelrae@pm.me</a>.
         For a privacy or data request, follow the instructions in the
         <a href="../#requests">Privacy Policy</a>.

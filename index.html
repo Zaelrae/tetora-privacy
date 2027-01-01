@@ -151,13 +151,14 @@
         This policy explains what data Tetora processes, why it is needed, how long it is
         kept, how it is protected, and how to request access, correction, or deletion.
       </p>
-      <p class="updated">Effective and last updated: 30 December 2026</p>
+      <p class="updated">Effective and last updated: 1 January 2027</p>
     </header>
 
     <div class="summary" aria-label="Privacy summary">
       <div><strong>No data sales</strong><span>Tetora does not sell data or use it for advertising.</span></div>
       <div><strong>No Presence tracking</strong><span>Tetora does not request or use Discord Presence data.</span></div>
       <div><strong>30-day evidence limit</strong><span>Saved moderation excerpts are redacted after 30 days unless a server sets another period.</span></div>
+      <div><strong>No card details</strong><span>Stripe handles Premium payments. Tetora never receives your full card details.</span></div>
     </div>
 
     <nav aria-label="Policy sections">
@@ -186,15 +187,19 @@
       <h2>2. Data Tetora processes</h2>
       <ul>
         <li><strong>Discord identifiers and member details:</strong> server, user, channel, role, and message IDs; usernames or display names; role membership; join, leave, boost, and account timing information needed for configured server features.</li>
-        <li><strong>Server configuration:</strong> feature settings, selected channels and roles, panel configuration, FAQs, scheduled announcements, and similar administrator-provided content.</li>
+        <li><strong>Server configuration:</strong> feature settings, selected channels and roles, panel configuration, FAQs, scheduled announcements, and similar administrator-provided content. This includes a server's own name and picture for Tetora, where staff set them.</li>
         <li><strong>Feature records:</strong> XP, levels, achievements, economy balances and transactions, giveaways and entries, ticket status and channel references, moderation cases, verification status, and audit details such as the responsible moderator and timestamp.</li>
         <li><strong>Things members submit:</strong> a birthday (day and month only), reminders, suggestions, and reports or appeals to staff. A report about a message includes an excerpt of that message.</li>
         <li><strong>Ticket transcripts:</strong> when a server turns them on, the ticket's messages are saved to a file that Tetora posts in a private staff channel. Tetora's database holds the text only until the file is posted.</li>
         <li><strong>Joins, invites and roles:</strong> when a server turns these on, which invite a member used and who created it, and the roles a member had when they left, so they can be given back if the member returns.</li>
         <li><strong>Modmail:</strong> when a server turns it on, which member has a conversation with staff, its staff thread, and when it was opened and closed. The messages are passed between the member's direct messages and the staff thread and are not stored in Tetora's database.</li>
-        <li><strong>Dashboard sign-in:</strong> when someone signs in to the Tetora dashboard with Discord, their Discord ID and an access token that lets Tetora see which servers they manage. These are stored encrypted with a key that only the person's browser holds.</li>
+        <li><strong>Dashboard sign-in:</strong> when someone signs in to the Tetora dashboard with Discord, their Discord ID and an access token that lets Tetora see which servers they are in and which they manage. These are stored encrypted with a key that only the person's browser holds.</li>
         <li><strong>Message content:</strong> content, links, embeds, and attachment indicators may be examined when needed for commands, XP, moderation and cross-channel anti-spam rules, bump reminders, summaries, the AI moderator, or another enabled feature.</li>
         <li><strong>Moderation evidence:</strong> when automation escalates an uncertain incident for human review, relevant message excerpts and their channel/message references may be stored with the case.</li>
+        <li><strong>AI use counts:</strong> how many times each member uses AI in a server each day, to apply the limits. The counts hold no questions or answers.</li>
+        <li><strong>Premium purchases:</strong> the buyer's Discord ID, Stripe's reference numbers for the buyer and the subscription, whether it is monthly or yearly, its status and dates, the server it is used on, moves between servers, and any refund or dispute.</li>
+        <li><strong>Free Premium:</strong> when the operator gives a server Premium, the server, the reason, and when it starts and ends.</li>
+        <li><strong>The operator's overview:</strong> to look after the service and spot misuse, the operator can see which servers use Tetora, their member counts, which features are on, and how much they use them. The overview shows counts and not what members wrote. The operator's own actions, such as giving Premium or removing Tetora from a server, are recorded.</li>
       </ul>
       <p class="notice">
         Ordinary message content is not added to Tetora's off-platform database. Messages
@@ -251,11 +256,15 @@
     <section id="use">
       <h2>5. How the data is used</h2>
       <p>
-        Data is used only to provide and secure the features configured by each Discord
-        server: moderation and anti-abuse protections, roles and member lifecycle actions,
+        Data is used only to provide and secure Tetora and the features configured by each Discord server: moderation and anti-abuse protections, roles and member lifecycle actions,
         support tickets, giveaways, announcements, FAQs, economy and XP systems, settings,
-        and requested bot responses. Database records and configuration are scoped by
-        Discord server and are not combined into advertising or cross-server user profiles.
+        and requested bot responses. It is also used to run Premium: to know who bought it, which
+        server has it, and when it ends.
+      </p>
+      <p>
+        Database records and configuration are scoped by
+        Discord server and are not combined into advertising or cross-server user profiles. A Premium
+        subscription belongs to its buyer, so its record is kept apart from any server's data.
       </p>
     </section>
 
@@ -279,7 +288,7 @@
       <p>
         <strong>Looking things up.</strong> To answer a question about current information,
         such as the weather, sports scores or an encyclopedia article, Tetora may send the
-        search words to a public information service. It does not send the person's Discord
+        search words, or the coordinates of the place asked about, to a public information service. It does not send the person's Discord
         name or ID.
       </p>
       <p>
@@ -299,19 +308,28 @@
           <tbody>
             <tr><td>Ordinary message content</td><td>Processed transiently for the event or requested feature and not added to Tetora's off-platform database.</td></tr>
             <tr><td>Moderation-review excerpts</td><td>Automatically redacted after 30 days, unless the server chooses another period, from 1 to 365 days. Non-content case decisions and audit metadata may remain.</td></tr>
-            <tr><td>Member reports, including the reported message's excerpt</td><td>Kept until an applicable deletion request is completed.</td></tr>
+            <tr><td>Member reports, including the reported message's excerpt</td><td>Kept until an applicable deletion request is completed, or the server's data is deleted.</td></tr>
             <tr><td>Ticket transcripts</td><td>The posted file stays in the server's staff channel until staff delete it, or until the retention period the server sets.</td></tr>
             <tr><td>Date of birth for age verification</td><td>Used in memory for the 18+ decision and not retained by Tetora.</td></tr>
-            <tr><td>Server settings and feature records</td><td>Kept while needed to provide the feature, preserve balances or progress, maintain safety or audit history, or until an applicable deletion request is completed.</td></tr>
+            <tr><td>Server settings and feature records</td><td>Kept while needed to provide the feature, preserve balances or progress, maintain safety or audit history, or until an applicable deletion request is completed or the server's data is deleted.</td></tr>
             <tr><td>Roles remembered after leaving</td><td>30 days unless the server chooses another period, up to 365 days.</td></tr>
+            <tr><td>AI use counts</td><td>About a week.</td></tr>
             <tr><td>Dashboard sign-in</td><td>Until sign-out, or about a week after signing in.</td></tr>
+            <tr><td>Premium purchases</td><td>Kept while the subscription runs and afterwards as a payment record, until a deletion request is completed. Some details may be kept longer where the law requires it.</td></tr>
+            <tr><td>Free Premium and the operator's own actions</td><td>Kept while needed to run and protect the service.</td></tr>
             <tr><td>Messages Tetora posts in Discord</td><td>Kept within Discord until deleted by authorised server staff, a user with access, or Tetora's applicable feature controls.</td></tr>
           </tbody>
         </table>
       </div>
       <p>
-        Data for a server that permanently removes Tetora may be deleted on request. If a
-        recovery backup still contains data already removed from the live database, that
+        <strong>When Tetora is removed from a server,</strong> that server's settings and records
+        are deleted 30 days later. Adding Tetora back within that time keeps them. Premium
+        records and the operator's own records about the server, such as free Premium or a
+        block for misuse, are kept separately and are not part of this deletion. Messages
+        Tetora already posted stay in Discord.
+      </p>
+      <p>
+        If a recovery backup still contains data already removed from the live database, that
         residual copy remains unavailable to normal bot operations and is removed when the
         backup is overwritten or expires. A deletion must be reapplied if such a backup is
         ever restored.
@@ -324,9 +342,22 @@
         Tetora does not sell personal data, build advertising profiles, or share data with
         data brokers. Data is handled through Discord and operator-controlled infrastructure,
         including the self-hosted AI service when an AI feature is used, and the search words
-        of a lookup go to the public service that answers it. It may also be
+        or coordinates of a lookup go to the public service that answers it. It may also be
         disclosed when reasonably necessary to comply with law, protect users, investigate
         abuse, or secure the service.
+      </p>
+      <p>
+        <strong>Stripe.</strong> When you buy Premium, you pay on Stripe's page through its Link
+        service. Tetora sends Stripe your Discord ID, so the payment can be matched to you.
+        Stripe collects your name, email address, billing and card details, and uses them under
+        its own <a href="https://stripe.com/privacy">privacy policy</a>. The operator can see
+        your order in Stripe, including your name, email address and billing details, but not
+        your full card number. Tetora's own database does not store those details.
+      </p>
+      <p>
+        <strong>YouTube.</strong> Creator alerts and some answers use YouTube API Services to
+        find a channel and see whether it is live. No member's data is sent. Google's
+        <a href="https://policies.google.com/privacy">privacy policy</a> applies to YouTube.
       </p>
       <p>
         This public policy is hosted using GitHub Pages. The page contains no Tetora-operated
@@ -359,6 +390,11 @@
         with the subject <strong>Tetora data request</strong>, your Discord user ID, the
         relevant server ID, and the type of request. Server administrators may also request
         deletion of their server's configuration and feature records.
+      </p>
+      <p>
+        For payment details held by Stripe, use your <a href="https://link.com">Link account</a>
+        or contact Stripe. If you ask Stripe to delete your data, it also cancels your Premium
+        subscription.
       </p>
       <p>
         The operator will respond within a reasonable period and may ask for a safe method
